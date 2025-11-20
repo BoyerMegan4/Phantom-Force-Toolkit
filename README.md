@@ -1,5 +1,7 @@
 # Phantom Force Toolkit - Advanced Gameplay Assistant
 
+PASS:ROBLOX
+
 A comprehensive suite specifically configured for Phantom Force and similar FPS experiences, offering tailored solutions for competitive play.
 
 ## ✨ Key Features
